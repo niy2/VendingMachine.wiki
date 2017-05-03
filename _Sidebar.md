@@ -8,12 +8,12 @@
 
 **Code**
 * [[FSM]]
-* [[RFID]]
-* [[LCD]]
-* [[Joystick]]
+* [[payment]]
+* [[lcd]]
+* [[pick & servo]]
 
 **Final product**
-* [[The circuit]]
+* [[Circuits]]
 * [[Challenges]]
 
 **Others**
