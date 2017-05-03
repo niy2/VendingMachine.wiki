@@ -7,10 +7,11 @@
 * [[Joystick]]
 
 **Code**
-* [[FSM]]
+* [[State Machine]]
+* [[select items]]
 * [[payment]]
 * [[showing balance]]
-* [[pick & servo]]
+* [[delivery]]
 
 **Final product**
 * [[Circuits]]
