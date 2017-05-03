@@ -9,7 +9,7 @@
 **Code**
 * [[FSM]]
 * [[payment]]
-* [[lcd]]
+* [[showing balance]]
 * [[pick & servo]]
 
 **Final product**
