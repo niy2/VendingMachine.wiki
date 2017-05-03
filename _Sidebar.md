@@ -1,19 +1,20 @@
 **Intro**
 * [[Home]]
-* [[Two Models: general]]
 
 **Hardware**
-* [[Photoresistor]]
-* [[Buzzer]]
+* [[RFID]]
+* [[LCD]]
+* [[Joystick]]
 
 **Code**
 * [[FSM]]
-* [[First model: free play]]
-* [[Second Model: learning]]
+* [[RFID]]
+* [[LCD]]
+* [[Joystick]]
 
 **Final product**
 * [[The circuit]]
-* [[Debug problems]]
+* [[Challenges]]
 
 **Others**
-* [[Future improvements]]
+* [[Improvements]]
