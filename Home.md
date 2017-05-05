@@ -1,8 +1,12 @@
 Welcome to the VendingMachine wiki! 
 Group Member: 
+
 Yezhou Ni
+
 Hanqing Nie
+
 Yi Zhan
+
 Haitao Lu
 
 ## What is this project about?
