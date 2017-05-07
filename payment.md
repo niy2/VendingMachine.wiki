@@ -1,4 +1,6 @@
-## RFID Code
+Users can use RFID to buy things in our vending machine.
+
+## RFID 
 
 Check is there a card attach and read the unique ID of the card.
   
