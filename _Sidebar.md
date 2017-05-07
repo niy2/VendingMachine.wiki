@@ -5,6 +5,7 @@
 * [[RFID]]
 * [[LCD]]
 * [[Joystick]]
+* [[Servo]]
 
 **Code**
 * [[State Machine]]
