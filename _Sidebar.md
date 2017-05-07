@@ -8,7 +8,7 @@
 * [[Servo]]
 
 **Code**
-* [[Framework]]
+* [[State machine]]
 * [[select items]]
 * [[payment]]
 * [[showing balance]]
