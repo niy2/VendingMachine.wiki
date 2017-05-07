@@ -37,3 +37,5 @@ The code above shows part of the procedure how we shrink the original code step 
         state = S;
         digitalWrite(A3,LOW);
 
+
+
