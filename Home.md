@@ -58,5 +58,4 @@ Here is the equipment that we need to have.
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTCrZDur2hfMVk9nxCGE93fz3a9VnRrji1WE_pZx0GtNacMsHrbQ)## 
 
 
-## If You Are Interested In Our Group Project, Please Look At The Video Below
 
