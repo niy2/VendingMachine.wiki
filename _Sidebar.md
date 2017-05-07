@@ -14,7 +14,7 @@
 * [[delivery]]
 
 **Final product**
-* [[Circuits]]
+* [[Video]]
 * [[Challenges]]
 
 **Others**
