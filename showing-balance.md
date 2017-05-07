@@ -1,4 +1,5 @@
-## LCD Code
+We are using LCD to show balance and the price of each item.
+
 
 Clear the content of LCD screen.
 
