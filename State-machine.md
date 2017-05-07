@@ -6,7 +6,7 @@ The whole project contained two parts, which originally designed as an I2C maste
 
 The first Arduino controls the RFID reader and the LCD screen; the second one controls four motors, four LEDs and the joystick. We ask users to select item first (using joystick), then tap the tag, and the motor shall push the item out.
 
-## Frist Arduino
+## FSM
 
 The code is designed based on a state machine. The original design of this part contains 21 states, it was a very miscellaneous system, and more then 500 lines of code. Some of which are proved being useless and superfluous later. We cut the first version into the second one, which contain 18 states. Although the simplify doesn't seem very impressed, it actually cut half of the procedure, thanks to the new method we found of writing data into RFID tags. Right after that change, when we combine RFID with motor, we realized a big issue existing in the code: the sequence. 
 
