@@ -4,7 +4,6 @@
 **Hardware**
 * [[RFID]]
 * [[LCD]]
-* [[Joystick & LEDs]]
 * [[Servo]]
 
 **Code**
